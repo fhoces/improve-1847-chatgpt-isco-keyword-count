@@ -1,0 +1,10 @@
+id	choice	option used	other options (diagnostics only)	place in the paper
+C1	edition and file of ISCO	ISCO-08, ILO file "ISCO-08 EN Structure and definitions.xlsx" (2021 release)	none	Table 1, p. 108 (ISCO-08 counts); text p. 108 "I focus on the International Standard Classification of Occupations"
+C2	unit counted as a "job"	every row of the file at all four levels: 10 + 43 + 130 + 436 = 619	unit groups only (436)	Table 2, p. 109 (619 in all; each row sum equals 1 + sub-major + minor + unit groups of Table 1)
+C2b	labels of Table 2 to ISCO major groups	"Clerical, service and sales workers" = 4; "Services and sales workers" = 5; "Skilled agricultural and trades workers" = 6; others by name	none (row sums 42, 58, 31 agree)	Table 2, p. 109
+C3	text searched	the "Tasks include" column	Definition plus Tasks include	p. 110 "Each job in the ISCO is defined by a task description"
+C4	word list	the 56 items of note 2, split at commas and the final "and"	none	note 2, p. 114
+C5	matching	case-insensitive, whole word, exact form; a hyphen also matches a space	British spellings added; substring counting	not stated (p. 110)
+C6	count per job	distinct list words present	all occurrences	p. 110 "the number of tasks they used"
+C7	class of exactly 7 and exactly 3	7 = Partial, 3 = No impact (two "more than" tests in a cascade)	7 = Full; 3 = Partial	p. 110 "more than 7 ... more than 3 but less than 7 ... less than 3"
+C8	shares	class count over all 619 rows	none	abstract p. 100; Figure 8 p. 114

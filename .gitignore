@@ -1,0 +1,11 @@
+__pycache__/
+*.pdf
+*.zip
+*.xlsx
+improved/inputs/ilo/
+improved/inputs/paper/
+improved/out/word_list.txt
+improved/out/job_counts.tsv
+improved/out/run_log.txt
+improved/out/gate.txt
+.DS_Store

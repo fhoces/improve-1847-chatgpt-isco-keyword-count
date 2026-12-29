@@ -1,0 +1,28 @@
+PASS	gate: words in note 2	ours=56	paper=56
+PASS	gate: rows counted	ours=619	paper=619
+PASS	gate: rows in major group 1	ours=47	paper=47
+PASS	gate: rows in major group 2	ours=126	paper=126
+PASS	gate: rows in major group 3	ours=110	paper=110
+PASS	gate: rows in major group 4	ours=42	paper=42
+PASS	gate: rows in major group 5	ours=58	paper=58
+PASS	gate: rows in major group 6	ours=31	paper=31
+PASS	gate: rows in major group 7	ours=86	paper=86
+PASS	gate: rows in major group 8	ours=58	paper=58
+PASS	gate: rows in major group 9	ours=51	paper=51
+PASS	gate: rows in major group 0	ours=10	paper=10
+PASS	total: share denominator and class counts	ours=[619] / 619	paper=619
+FAIL	MAIN: share full (within 4 percent)	ours=6.95	paper=32.8
+PASS	side: share partial (within 4 percent)	ours=37.00	paper=36.5
+FAIL	side: share none (within 4 percent)	ours=56.06	paper=30.7
+FAIL	side: Table 2 major group 2 (full, partial, none)	ours=(27, 75, 24)	paper=(95, 22, 9)
+FAIL	side: Table 2 major group 3 (full, partial, none)	ours=(6, 54, 50)	paper=(60, 34, 16)
+FAIL	side: Table 2 major group 1 (full, partial, none)	ours=(5, 29, 13)	paper=(20, 21, 6)
+FAIL	side: Table 2 major group 4 (full, partial, none)	ours=(0, 15, 27)	paper=(8, 20, 14)
+FAIL	side: Table 2 major group 7 (full, partial, none)	ours=(1, 13, 72)	paper=(8, 33, 45)
+FAIL	side: Table 2 major group 8 (full, partial, none)	ours=(0, 6, 52)	paper=(5, 19, 34)
+FAIL	side: Table 2 major group 6 (full, partial, none)	ours=(4, 20, 7)	paper=(4, 24, 3)
+FAIL	side: Table 2 major group 5 (full, partial, none)	ours=(0, 12, 46)	paper=(3, 37, 18)
+PASS	side: Table 2 major group 0 (full, partial, none)	ours=(0, 0, 10)	paper=(0, 0, 10)
+FAIL	side: Table 2 major group 9 (full, partial, none)	ours=(0, 5, 46)	paper=(0, 16, 35)
+INFO	Table 2 rows matching exactly	1 of 10
+RESULT	main number misses	ours=6.95	paper=32.8

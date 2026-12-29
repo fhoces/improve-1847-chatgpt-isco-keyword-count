@@ -1,0 +1,4 @@
+CAUGHT	P1 wrong filter: unit groups only	failed checks: gate: rows counted; gate: rows in major group 0; gate: rows in major group 1; gate: rows in major group 2; gate: rows in major group 3; gate: rows in major group 4; gate: rows in major group 5; gate: rows in major group 6; gate: rows in major group 7; gate: rows in major group 8; gate: rows in major group 9
+CAUGHT	P2 wrong key: major group from the last digit	failed checks: gate: rows in major group 0; gate: rows in major group 1; gate: rows in major group 2; gate: rows in major group 3; gate: rows in major group 4; gate: rows in major group 5; gate: rows in major group 6; gate: rows in major group 7; gate: rows in major group 8; gate: rows in major group 9
+CAUGHT	P3 word list cut to its first half	failed checks: gate: words in note 2
+CAUGHT	P4 shares over unit groups only	failed checks: total: share denominator and class counts

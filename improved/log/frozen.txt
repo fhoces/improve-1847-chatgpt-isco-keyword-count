@@ -1,0 +1,59 @@
+Frozen note, study 1847, "Economics of ChatGPT: A Labor Market View on the Occupational Impact of Artificial Intelligence"
+(Zarifhonarvar, Journal of Electronic Business and Digital Economics 3(2), 2024, pp. 100-116, doi 10.1108/JEBDE-10-2023-0021, CC BY 4.0).
+Written before any keyword was counted. Clock (date): Mon Dec 28 21:51:17 PST 2026
+
+MAIN NUMBER
+- Share of ISCO "jobs" classed Full Impact: 32.8 percent (abstract p. 100; conclusion p. 113; Figure 8 p. 114; from Table 2 p. 109:
+  203 of 619). Side numbers of the same paragraph: Partial Impact 36.5 percent (226 of 619), No Impact 30.7 percent (190 of 619).
+- Side checks (not the level): the 30 counts of Table 2 (10 major groups x 3 classes), each reported as a pair.
+
+MATCH RULE (in full, as in the brief of 28 December)
+Within 4 percent in levels and the same direction; AND, when the number has one or two digits or the band would also pass a wrong
+variant or "no effect", it must round to the printed digits. Both conditions hold together. The shares have three digits; the band of
+32.8 is 31.49 to 34.11. A side number that misses while the main output matches keeps the level and is reported as a miss.
+
+INPUTS
+1. ILO, ISCO-08 structure and definitions, English, Excel file "ISCO-08 EN Structure and definitions.xlsx",
+   https://www.ilo.org/ilostat-files/ISCO/newdocs-08-2021/ISCO-08/ISCO-08%20EN%20Structure%20and%20definitions.xlsx
+   (served from webapps.ilo.org), fetched 2026-12-28, sha256 df10744491b4216ed3580e8263b6324502e774c16667a1d7ecdbee50e85505e7.
+   One sheet "ISCO-08 EN Struct and defin", 619 data rows; columns Level, ISCO 08 Code, Title EN, Definition, Tasks include,
+   Included occupations, Excluded occupations, Notes. The ILO's release of 2021 (folder newdocs-08-2021) of the 2008 classification.
+2. The word list: note 2 of the article (p. 114), read at run time from a text copy of the article (text extracted from the PDF),
+   between "These tasks include:" and the start of note 3. Never typed into code.
+
+CHOICES THE PAPER LEAVES OPEN (option chosen, reason)
+C1 Edition and file: ISCO-08, the ILO file above. Reason: Table 1 (p. 108) prints the ISCO-08 counts (10, 43, 130, 436).
+C2 Unit counted ("job"): every row of the file at all four levels (10 major + 43 sub-major + 130 minor + 436 unit groups = 619).
+   Reason: Table 2 totals 619, and each Table 2 row sum equals 1 + sub-major + minor + unit groups of its major group in Table 1
+   (Professionals 126 = 1+6+27+92; Technicians 110; Managers 47; Clerical 42; Craft 86; Plant 58; Skilled agricultural 31;
+   Service and sales 58; Armed forces 10; Elementary 51). GATE 1 (before any share is computed): the file must give 619 rows and
+   these 10 row counts by major group (first digit of the code). If it fails, stop.
+   Table 2 labels mapped to ISCO major groups: "Clerical, service and sales workers" = 4 (Clerical support workers, 42 rows);
+   "Services and sales workers" = 5 (58); "Skilled agricultural and trades workers" = 6 (31); the others by their name.
+C3 Text of a job: the "Tasks include" column only (empty for 16 rows, 10 of them armed forces). Reason: "Each job in the ISCO is
+   defined by a task description" (p. 110) and the counted items are called tasks. Seen before freezing: the 10 armed forces rows have
+   an empty Tasks column, consistent with Table 2 (0, 0, 10); that is the only class outcome I know before the run.
+C4 Word list: the 56 items of note 2, split at commas and at the final "and", lower case. Gate: 56 items. "data-processing" matches
+   "data-processing" or "data processing".
+C5 Matching: case-insensitive, whole word (no stemming, no other forms), on the text with line breaks as spaces.
+C6 Count per job ("the number of tasks they used"): the number of distinct list words that occur in the job's text.
+C7 Classes: count > 7 Full; 3 < count <= 7 Partial; count <= 3 No impact. So exactly 7 is Partial and exactly 3 is No impact.
+   Reason: the paper writes each class with "more than" ("more than 7", "more than 3 but less than 7"), and a cascade of the two
+   "more than" tests leaves 7 in Partial and 3 in No impact. Other readings are equally possible; they are run only as diagnostics
+   after the result: 3 in Partial; 7 in Full; occurrences instead of distinct words; Definition plus Tasks as the text.
+C8 Shares: class count over all 619 rows, percent, one decimal.
+
+TESTS THAT MUST FAIL (planted errors)
+P1 Keep only unit groups (436 rows), a wrong filter: Gate 1 must fail.
+P2 Assign major group by the last digit of the code, a wrong key: Gate 1 must fail.
+P3 Word list cut to its first half: the 56-word gate must fail.
+P4 Shares over the 436 unit groups instead of 619 rows: the total check (619) must fail.
+
+WHAT I HAD SEEN OF THE RESULT BEFORE THIS NOTE
+Only the printed numbers of the paper (Table 2, the shares) and the file's layout: columns, level counts, the empty Tasks column of 16 rows.
+No keyword was matched or counted.
+
+DIAGNOSTIC ONLY (not a check): "902 unique tasks" (p. 110) against the number of distinct words ending in "ing" in the Tasks column.
+
+ADDED AFTER THE FIRST RUN (Mon Dec 28 21:52:55 PST 2026): the check "share denominator and class counts" (619) was added to test/checks.py because P4 was
+not caught by the checks as first written. It does not change any number. The first run gave Full 6.95 percent (a miss).

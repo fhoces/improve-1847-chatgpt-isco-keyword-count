@@ -1,0 +1,23 @@
+text	count	seven_is	three_is	full	partial	none	full_pct	partial_pct	none_pct
+tasks	distinct	partial	none	43	229	347	6.9	37.0	56.1
+tasks	distinct	partial	partial	43	329	247	6.9	53.2	39.9
+tasks	distinct	full	none	77	195	347	12.4	31.5	56.1
+tasks	distinct	full	partial	77	295	247	12.4	47.7	39.9
+tasks	occurrences	partial	none	106	226	287	17.1	36.5	46.4
+tasks	occurrences	partial	partial	106	303	210	17.1	48.9	33.9
+tasks	occurrences	full	none	144	188	287	23.3	30.4	46.4
+tasks	occurrences	full	partial	144	265	210	23.3	42.8	33.9
+definition_and_tasks	distinct	partial	none	44	233	342	7.1	37.6	55.3
+definition_and_tasks	distinct	partial	partial	44	335	240	7.1	54.1	38.8
+definition_and_tasks	distinct	full	none	80	197	342	12.9	31.8	55.3
+definition_and_tasks	distinct	full	partial	80	299	240	12.9	48.3	38.8
+definition_and_tasks	occurrences	partial	none	118	221	280	19.1	35.7	45.2
+definition_and_tasks	occurrences	partial	partial	118	303	198	19.1	48.9	32.0
+definition_and_tasks	occurrences	full	none	156	183	280	25.2	29.6	45.2
+definition_and_tasks	occurrences	full	partial	156	265	198	25.2	42.8	32.0
+
+frozen reading, rows by number of distinct list words: 0:73, 1:81, 2:93, 3:100, 4:92, 5:60, 6:43, 7:34, 8:23, 9:7, 10:7, 11:4, 12:1, 13:1
+distinct words ending in -ing in the Tasks column: 971; all distinct words: 5869
+spelling: analyzing in 1 rows; analysing in 68 rows
+spelling: organizing in 47 rows; organising in 5 rows
+spelling: summarizing in 2 rows; summarising in 0 rows
