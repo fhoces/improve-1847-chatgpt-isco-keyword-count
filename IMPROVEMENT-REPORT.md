@@ -5,8 +5,8 @@
 | Study | Economics of ChatGPT: A Labor Market View on the Occupational Impact of Artificial Intelligence |
 | Authors | Ali Zarifhonarvar, 2024 |
 | Version used | Journal of Electronic Business and Digital Economics 3(2), pages 100 to 116, https://doi.org/10.1108/JEBDE-10-2023-0021 (open access, CC BY 4.0). Page numbers below are the printed ones |
-| Census score before | 3 of 7: method described in detail; no code or data published |
-| Census score after | 5 of 7: the chain runs from the public ISCO-08 file and the word list printed in the paper, and the main number misses; mark "inputs as printed (word list)" |
+| Census score before | 2 of 6: method described in detail; no code or data published |
+| Census score after | 4 of 6: the chain runs from the public ISCO-08 file and the word list printed in the paper, and the main number misses; mark "inputs as printed (word list)" |
 | Date | 28 December 2026 |
 | Done by | Claude Opus 5.5, under the census project's improvement protocol |
 | Cost | 3.68 dollars at API list prices: 1.60 for the searches, the code and its checks and 2.08 for the second check and this repository |
